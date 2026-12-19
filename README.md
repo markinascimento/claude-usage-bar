@@ -91,8 +91,7 @@ first reply in a session.
 
 ## Contributing
 
-This project does not accept contributions. Pull requests will be closed
-without review. You're welcome to open an issue to report a bug.
+This project does not accept contributions, issues or pull requests.
 
 ## License
 
