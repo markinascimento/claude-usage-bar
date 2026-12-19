@@ -50,8 +50,16 @@ The bar appears under the prompt; rate limits fill in after the first reply.
 
 ### Change the language
 
-Labels are in English by default. To switch to Portuguese, open `/config`,
-find **Language** under `usage-bar` and pick `pt`. The bar reloads by itself.
+Labels are in English by default. To switch to Portuguese, type:
+
+```
+/plugin configure usage-bar@claude-usage-bar
+```
+
+and set **Language** to `pt`. The bar reloads by itself.
+
+After installing, Claude Code may say that one option is not yet set: that is
+the language, and English is used until you pick one.
 
 ### Update
 
