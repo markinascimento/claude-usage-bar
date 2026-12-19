@@ -1,0 +1,24 @@
+{
+  "name": "usage-bar",
+  "version": "0.3.1",
+  "description": "Status line with context usage, 5-hour and weekly limits, reset countdown and pace",
+  "author": {
+    "name": "markinascimento"
+  },
+  "homepage": "https://github.com/markinascimento/claude-usage-bar",
+  "repository": "https://github.com/markinascimento/claude-usage-bar",
+  "license": "SEE LICENSE IN LICENSE",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Language",
+      "description": "Language of the status line labels (en or pt)",
+      "options": [
+        "en",
+        "pt"
+      ],
+      "default": "en"
+    }
+  }
+}

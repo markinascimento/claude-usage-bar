@@ -1,0 +1,12 @@
+{
+  "name": "claude-usage-bar",
+  "description": "A status line for Claude Code showing context usage and rate limits",
+  "owner": { "name": "markinascimento" },
+  "plugins": [
+    {
+      "name": "usage-bar",
+      "source": "./usage-bar",
+      "description": "Status line with context usage, 5-hour and weekly limits, reset countdown and pace"
+    }
+  ]
+}
