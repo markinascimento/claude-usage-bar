@@ -13,6 +13,10 @@ each one resets, and whether your current pace will run out before then.
 
 ![usage-bar in the terminal](docs/screenshot.png)
 
+Everything shown comes from **your own Claude Code session**: the mod reads
+what Claude Code already knows about your account, runs entirely on your
+machine and sends nothing anywhere. The values above are just an example.
+
 ## Features
 
 - **Context window**: percentage and tokens used (`76k/200k`)
